@@ -9,4 +9,4 @@
 * [Game Tutorial in MonoGame](https://github.com/andreicruceru95/RPGGame/wiki/Game-Tutorial)
 
 
-## Download Your free Space Game Assets MegaPackage at [Mega Package](https://gamesupply.itch.io/ultimate-space-game-mega-asset-package/download/eyJleHBpcmVzIjoxNjE1OTM5MDQ1LCJpZCI6NjUyNjE1fQ%3d%3d.oByrNSgPx4q20Tqq8AJXZ9%2fYYXg%3d)
+## Download your free Space Game Mega Package at [Mega Package](https://gamesupply.itch.io/ultimate-space-game-mega-asset-package/download/eyJleHBpcmVzIjoxNjE1OTM5MDQ1LCJpZCI6NjUyNjE1fQ%3d%3d.oByrNSgPx4q20Tqq8AJXZ9%2fYYXg%3d)
