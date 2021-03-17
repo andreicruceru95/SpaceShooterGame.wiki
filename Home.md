@@ -13,7 +13,7 @@ It has a fully operational music and sound effect system, and texture loading sy
 
 ![Image2](https://github.com/andreicruceru95/App05Template/blob/master/SpaceShooter/Documentation/Capture2.JPG)
 
-## Image3 - The projectiles explode and are removed after 1.5seconds of activity. 
+## Image3 - The projectiles explode and are removed after 1.5seconds of screen time. 
 ![Image3](https://github.com/andreicruceru95/App05Template/blob/master/SpaceShooter/Documentation/Capture3.JPG)
 
 ## Useful resources for creating and personalizing your game:
