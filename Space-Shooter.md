@@ -4,15 +4,15 @@ Space shooter is a 2D shooting game. The player's role is to survive through an 
 
 ## Features
 
-1). Menu screen.
-2). Credits display.
-3). Ranking system.
-4). Introduction system.
-5). Explosion animations.
-6). Music and sound effects.
-7). Per-Pixel collision detection.
-8). Button with Event Handlers.
-9). Player input managed by Event Handlers.
+1. Menu screen.
+2. Credits display.
+3. Ranking system.
+4. Introduction system.
+5. Explosion animations.
+6. Music and sound effects.
+7. Per-Pixel collision detection.
+8. Button with Event Handlers.
+9. Player input managed by Event Handlers.
 
 ## Inheritance
 
